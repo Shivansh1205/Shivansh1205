@@ -49,7 +49,7 @@ Feed it traces from AutoGen, CrewAI or LangGraph and it tells you *why* your age
 </td>
 <td width="50%" valign="top">
 
-### RAG Abstention Layer
+### [RAG Abstention Layer](https://github.com/Shivansh1205/rag-absentation-layer-)
 **Teaching RAG to say "I don't know".**
 A drop-in layer between retrieval and generation that predicts whether the context can actually answer the question, before the LLM makes something up.
 
@@ -60,7 +60,7 @@ Hallucinations: **45% → 17%** (and **0%** at strict threshold)
 <tr>
 <td colspan="2" valign="top">
 
-### ThreatLens
+### [ThreatLens](https://github.com/Shivansh1205/Threat-Lens)
 **An intrusion detector that explains itself.**
 Real-time log analysis catching brute force, port scans and insider threats, with 0–100 risk scoring and an LLM that tells you what just happened in plain English.
 
