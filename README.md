@@ -34,54 +34,17 @@ class Shivansh:
 
 ---
 
-## What I'm shipping
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [AgentDoc](https://github.com/Shivansh1205/AgentDoc)
-**Sentry, but for multi-agent LLM systems.**
-Feed it traces from AutoGen, CrewAI or LangGraph and it tells you *why* your agents fell apart, mapped to the 14 failure modes of the MAST taxonomy.
-
-`Python` `Groq` `CLI` · 113 tests passing
-
-</td>
-<td width="50%" valign="top">
-
-### [RAG Abstention Layer](https://github.com/Shivansh1205/rag-absentation-layer-)
-**Teaching RAG to say "I don't know".**
-A drop-in layer between retrieval and generation that predicts whether the context can actually answer the question, before the LLM makes something up.
-
-Hallucinations: **45% → 17%** (and **0%** at strict threshold)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### [ThreatLens](https://github.com/Shivansh1205/Threat-Lens)
-**An intrusion detector that explains itself.**
-Real-time log analysis catching brute force, port scans and insider threats, with 0–100 risk scoring and an LLM that tells you what just happened in plain English.
-
-`FastAPI` `PostgreSQL` `React` `WebSockets` `Ollama`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>More things I've built (click to expand)</b></summary>
-<br>
+## Projects
 
 | Project | What it is |
 |---|---|
-| [Sleep Disorder Detection](https://github.com/Paras-ydv/Sleep-Disorder-ML-Project) | Spots sleep apnea & insomnia from PSG + sonogram signals (MNE, pyEDFlib, scikit-learn, Streamlit) |
-| [UIDAI Aadhaar Analytics](https://github.com/Paras-ydv/uidai) | Dashboard on biometric failures, fraud signals and rural vs urban adoption |
+| [AgentDoc](https://github.com/Shivansh1205/AgentDoc) | **Sentry, but for multi-agent LLM systems.** Feed it traces from AutoGen, CrewAI or LangGraph and it tells you *why* your agents fell apart, mapped to the 14 failure modes of the MAST taxonomy. `Python` `Groq` `CLI` · 113 tests passing |
+| [ThreatLens](https://github.com/Shivansh1205/Threat-Lens) | **An intrusion detector that explains itself.** Real-time log analysis catching brute force, port scans and insider threats, with 0–100 risk scoring and an LLM that tells you what just happened in plain English. `FastAPI` `PostgreSQL` `React` `WebSockets` `Ollama` |
+| [RAG Abstention Layer](https://github.com/Shivansh1205/rag-absentation-layer-) | **Teaching RAG to say "I don't know".** A drop-in layer between retrieval and generation that predicts whether the context can actually answer the question, before the LLM makes something up. Hallucinations: **45% → 17%** (and **0%** at strict threshold) |
 | [TestPilot_AI](https://github.com/Paras-ydv/TestPilot_AI) | Developer workflow & test-automation tool (TypeScript, formerly `dad-cli`) |
+| [UIDAI Aadhaar Analytics](https://github.com/Paras-ydv/uidai) | Dashboard on biometric failures, fraud signals and rural vs urban adoption |
+| [Sleep Disorder Detection](https://github.com/Paras-ydv/Sleep-Disorder-ML-Project) | Spots sleep apnea & insomnia from PSG + sonogram signals (MNE, pyEDFlib, scikit-learn, Streamlit) |
 | [Backbench](https://telltales.vercel.app/) | Anonymous meme & confession board for BMSCE, built *between rounds* of a Databricks hackathon |
-
-</details>
 
 ---
 
