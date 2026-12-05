@@ -70,11 +70,11 @@ class Shivansh:
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shivansh1205&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansh1205&layout=compact&hide_border=true&theme=tokyonight" height="170" />
+  <img src="https://raw.githubusercontent.com/Shivansh1205/Shivansh1205/output/top-langs.svg" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shivansh1205&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Shivansh1205&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </p>
 
 <p align="center">
